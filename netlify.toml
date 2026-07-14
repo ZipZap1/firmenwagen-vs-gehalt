@@ -1,0 +1,12 @@
+# Netlify-Konfiguration für die statische Single-File-Seite.
+# Deploy:  npx netlify-cli deploy --prod   (im Ordner, Netlify-Account nötig)
+[build]
+  publish = "."
+  command = ""
+
+# Sinnvolle Sicherheits-Header (optional, schadet dem SEO nicht)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
